@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://survivalamazonas.de/sitemap.xml
